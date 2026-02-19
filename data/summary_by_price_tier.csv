@@ -1,0 +1,4 @@
+price_tier,events,avg_waste_rate,total_waste,total_cost,avg_waste_per_event
+High,674,8.8,26183,91640.5,38.8
+Low,435,5.4,9626,33691.0,22.1
+Moderate,673,5.8,15043,52650.5,22.4

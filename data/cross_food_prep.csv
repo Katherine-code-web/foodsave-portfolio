@@ -1,0 +1,16 @@
+food_type,prep_method,events,avg_waste_rate,avg_waste
+Baked Goods,Buffet,66,6.9,29.3
+Baked Goods,Finger Food,175,6.0,23.4
+Baked Goods,Sit-down Dinner,178,7.7,34.0
+Dairy Products,Buffet,64,7.0,29.2
+Dairy Products,Finger Food,162,6.0,23.2
+Dairy Products,Sit-down Dinner,161,7.5,32.0
+Fruits,Buffet,55,7.4,31.5
+Fruits,Finger Food,133,6.2,23.9
+Fruits,Sit-down Dinner,140,7.7,34.0
+Meat,Buffet,78,6.8,28.7
+Meat,Finger Food,156,6.0,23.3
+Meat,Sit-down Dinner,203,7.5,32.9
+Vegetables,Buffet,36,6.9,28.9
+Vegetables,Finger Food,76,5.7,20.9
+Vegetables,Sit-down Dinner,99,7.4,31.9
